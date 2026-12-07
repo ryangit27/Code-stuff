@@ -2,7 +2,7 @@ package U1T8_Labs;
 // Lab 1
 public class Letter {
     // instance variables
-    String signatureName = "Ms. Turin";
+    private String signatureName = "Ms. Turin";
 
     // constructor; since there are no instance variables to initialize,
     // this constructor has no parameters and has an empty body: { }
