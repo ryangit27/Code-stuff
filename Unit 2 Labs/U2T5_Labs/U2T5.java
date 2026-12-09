@@ -1,6 +1,6 @@
 package U2T5_Labs;
 
-public class U1T5 {
+public class U2T5 {
     public static void main(String[] args) {
         // Lab U1T5
 
